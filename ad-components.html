@@ -1,0 +1,160 @@
+<!-- @dsCard group="Componentes de Ads" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>TLC — Componentes de Ads</title>
+<style>
+  @font-face {
+    font-family: "Flavor_Sans";
+    src: url("../../Fonts/Flavor_sans.otf") format("opentype");
+  }
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap');
+  :root {
+    --font-display: "Flavor_Sans", "Barlow Condensed", sans-serif;
+    --font-body: "Roboto Mono", monospace;
+    --navy-950: #161518;
+    --purple-700: #663399;
+    --purple-400: #a537fd;
+    --blue-brand: #0097e6;
+    --ad-text-soft: #c9d2e3;
+    --ad-text-gold: #e3c495;
+    --ad-cta-glass: rgba(255,255,255,0.10);
+    --ad-cta-border: rgba(255,255,255,0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--navy-950); color: #fff; padding: 48px; font-family: var(--font-body); }
+  .section { margin-bottom: 48px; }
+  .label { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--purple-400); margin-bottom: 16px; }
+  .meta  { font-size: 10px; color: var(--ad-text-soft); margin-top: 12px; line-height: 1.5; }
+  hr { border: none; border-top: 1px solid rgba(255,255,255,0.07); margin: 40px 0; }
+
+  /* Logo Pill */
+  .logo-pill {
+    background: #ffffff;
+    border-radius: 999px;
+    padding: 12px 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo-pill-hex {
+    width: 28px; height: 28px;
+    background: var(--blue-brand);
+    clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  }
+  .logo-pill-text {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #353434;
+    text-transform: uppercase;
+  }
+
+  /* Product Badge */
+  .product-badge {
+    background: var(--purple-700);
+    color: white;
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-radius: 999px;
+    padding: 6px 20px;
+    display: inline-block;
+  }
+
+  /* CTA Pill */
+  .cta-pill {
+    background: var(--ad-cta-glass);
+    border: 1px solid var(--ad-cta-border);
+    border-radius: 14px;
+    padding: 22px 32px;
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 420px;
+  }
+
+  /* Price Block */
+  .price-block {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .price-anchor {
+    font-family: var(--font-display);
+    font-size: 72px;
+    font-weight: normal;
+    color: var(--ad-text-gold);
+    line-height: 1;
+    text-transform: uppercase;
+  }
+  .price-sub {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ad-text-soft);
+  }
+
+  /* Variants row */
+  .variants { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+</style>
+</head>
+<body>
+
+<div class="section">
+  <div class="label">Logo Pill — obrigatório no topo do ad</div>
+  <div class="logo-pill">
+    <div class="logo-pill-hex"></div>
+    <div class="logo-pill-text">Tech Leads Club</div>
+  </div>
+  <div class="meta">background: #ffffff · border-radius: 999px · padding: 12px 24px · gap: 10px<br>Logo hexagonal azul (#0097e6) + wordmark escuro (#353434)</div>
+</div>
+
+<hr>
+
+<div class="section">
+  <div class="label">Product Badge — variantes por produto</div>
+  <div class="variants">
+    <div class="product-badge">Comunidade</div>
+    <div class="product-badge">TLC Connect</div>
+    <div class="product-badge">Elevate</div>
+  </div>
+  <div class="meta">background: #663399 (--purple-700) · font: Roboto Mono 700 · UPPERCASE · letter-spacing 0.04em · padding: 6px 20px · border-radius: 999px</div>
+</div>
+
+<hr>
+
+<div class="section">
+  <div class="label">CTA Pill — glassmorphism</div>
+  <div class="cta-pill">
+    <span>Entrar na comunidade</span>
+    <span>→</span>
+  </div>
+  <div style="margin-top:12px;">
+    <div class="cta-pill">
+      <span>Quero o acesso anual</span>
+      <span>→</span>
+    </div>
+  </div>
+  <div class="meta">background: rgba(255,255,255,0.10) · border: 1px solid rgba(255,255,255,0.35) · border-radius: 14px · padding: 22px 32px · font: Roboto Mono 700</div>
+</div>
+
+<hr>
+
+<div class="section">
+  <div class="label">Bloco de Preço — âncora</div>
+  <div class="price-block">
+    <div class="price-anchor">R$899<span style="font-size:32px;">/ano</span></div>
+    <div class="price-sub">ou 12x R$92,98 · Comunidade TLC</div>
+  </div>
+  <div class="meta">Flavor_Sans · 60–84px · peso 800 · cor: --ad-text-gold (#e3c495) ou branco · complemento em Roboto Mono 500</div>
+</div>
+
+</body>
+</html>

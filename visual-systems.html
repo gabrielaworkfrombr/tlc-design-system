@@ -1,0 +1,175 @@
+<!-- @dsCard group="Sistemas Visuais" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>TLC — Sistemas Visuais de Ads</title>
+<style>
+  @font-face {
+    font-family: "Flavor_Sans";
+    src: url("../../Fonts/Flavor_sans.otf") format("opentype");
+  }
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap');
+  :root {
+    --font-display: "Flavor_Sans", "Barlow Condensed", sans-serif;
+    --font-body: "Roboto Mono", monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0f0f12; padding: 48px; font-family: var(--font-body); }
+
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .card {
+    border-radius: 16px;
+    padding: 40px 36px;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .system-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    margin-bottom: 8px;
+  }
+  .system-name {
+    font-family: var(--font-display);
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    line-height: 1.1;
+  }
+  .system-meta {
+    font-size: 10px;
+    font-weight: 400;
+    opacity: 0.65;
+    line-height: 1.6;
+    margin-top: 12px;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 999px;
+    align-self: flex-start;
+  }
+  .cta-pill-mini {
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.30);
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+  }
+
+  /* Navy Executivo */
+  .navy { background: linear-gradient(145deg, #161518 0%, #192a56 100%); color: #fff; }
+  .navy .system-name { color: #fff; }
+  .navy .badge { background: #663399; color: #fff; }
+  .navy .accent { color: #0097e6; }
+
+  /* Neon Roxo */
+  .neon { background: #16161C; color: #fff; }
+  .neon .system-name { color: #a537fd; }
+  .neon .badge { background: rgba(165,55,253,0.2); color: #a537fd; border: 1px solid rgba(165,55,253,0.4); }
+
+  /* Netflix Vermelho */
+  .netflix { background: #161518; color: #fff; }
+  .netflix .system-name { color: #E50914; }
+  .netflix .badge { background: #E50914; color: #fff; }
+
+  /* Editorial Claro */
+  .editorial { background: #f5f5f7; color: #161518; }
+  .editorial .system-label { color: #161518; }
+  .editorial .system-meta { color: #444; }
+  .editorial .badge { background: #192a56; color: #fff; }
+  .editorial .cta-pill-mini { background: #192a56; border-color: transparent; color: #fff; }
+</style>
+</head>
+<body>
+
+<div class="grid">
+
+  <!-- Navy Executivo -->
+  <div class="card navy">
+    <div>
+      <div class="system-label">Sistema 1 — padrão, mais amplo</div>
+      <div class="system-name">Navy<br>Executivo</div>
+      <div class="system-meta">
+        Fundo: #161518 → #192a56 gradiente<br>
+        Acento: <span class="accent">#0097e6</span> ou #e3c495<br>
+        Uso: campanhas padrão, retargeting, awareness
+      </div>
+    </div>
+    <div>
+      <div class="badge">Comunidade</div>
+      <div class="cta-pill-mini"><span>Entrar agora</span><span>→</span></div>
+    </div>
+  </div>
+
+  <!-- Neon Roxo -->
+  <div class="card neon">
+    <div>
+      <div class="system-label">Sistema 2 — alta energia</div>
+      <div class="system-name">Neon<br>Roxo</div>
+      <div class="system-meta">
+        Fundo: #16161C grafite puro<br>
+        Acento: #a537fd neon<br>
+        Uso: carrossel, conteúdo engajamento, stories
+      </div>
+    </div>
+    <div>
+      <div class="badge">TLC Connect</div>
+      <div class="cta-pill-mini"><span>Quero o acesso</span><span>→</span></div>
+    </div>
+  </div>
+
+  <!-- Netflix Vermelho -->
+  <div class="card netflix">
+    <div>
+      <div class="system-label">Sistema 3 — âncora-pop, usar pontualmente</div>
+      <div class="system-name">Netflix<br>Vermelho</div>
+      <div class="system-meta">
+        Fundo: #161518 preto-grafite<br>
+        Acento: #E50914<br>
+        Uso: hook de ruptura, split-test pontual
+      </div>
+    </div>
+    <div>
+      <div class="badge">Elevate</div>
+      <div class="cta-pill-mini"><span>Ver a formação</span><span>→</span></div>
+    </div>
+  </div>
+
+  <!-- Editorial Claro -->
+  <div class="card editorial">
+    <div>
+      <div class="system-label" style="color:#192a56;">Sistema 4 — separado, não misturar com escuros</div>
+      <div class="system-name" style="color:#192a56;">Editorial<br>Claro</div>
+      <div class="system-meta">
+        Fundo: #f5f5f7 ou #ffffff<br>
+        Acento: #192a56 navy ou #0097e6<br>
+        Uso: posts orgânicos, LinkedIn, press
+      </div>
+    </div>
+    <div>
+      <div class="badge">Comunidade</div>
+      <div class="cta-pill-mini"><span>Saiba mais</span><span>→</span></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

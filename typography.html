@@ -1,0 +1,96 @@
+<!-- @dsCard group="Tipografia" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>TLC — Tipografia</title>
+<style>
+  @font-face {
+    font-family: "Flavor_Sans";
+    src: url("../../Fonts/Flavor_sans.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+  }
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;500;600;700&display=swap');
+  :root {
+    --font-display: "Flavor_Sans", "Barlow Condensed", sans-serif;
+    --font-body:    "Roboto Mono", monospace;
+    --navy-950: #161518;
+    --navy-900: #1e1c25;
+    --purple-400: #a537fd;
+    --blue-brand: #0097e6;
+    --ad-text-soft: #c9d2e3;
+    --ad-text-gold: #e3c495;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--navy-950); color: #fff; padding: 48px; }
+  .label { font-family: var(--font-body); font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--purple-400); margin-bottom: 8px; }
+  .meta  { font-family: var(--font-body); font-size: 10px; color: var(--ad-text-soft); margin-top: 6px; }
+  .block { margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .block:last-child { border-bottom: none; }
+
+  .h1-sample  { font-family: var(--font-display); font-size: 72px; font-weight: normal; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1; color: #fff; }
+  .h2-sample  { font-family: var(--font-body); font-size: 32px; font-weight: 700; color: #fff; }
+  .body-sample { font-family: var(--font-body); font-size: 16px; font-weight: 400; line-height: 1.6; color: var(--ad-text-soft); max-width: 520px; }
+  .caption-sample { font-family: var(--font-body); font-size: 13px; font-weight: 600; letter-spacing: 0.05em; color: var(--ad-text-gold); }
+
+  .scale { display: flex; flex-direction: column; gap: 4px; }
+  .scale-row { display: flex; align-items: baseline; gap: 16px; }
+  .scale-size { font-family: var(--font-body); font-size: 10px; color: var(--ad-text-soft); width: 48px; flex-shrink: 0; }
+</style>
+</head>
+<body>
+
+<div class="block">
+  <div class="label">H1 / Headline — Flavor_Sans Regular</div>
+  <div class="h1-sample">Tech Leads Club</div>
+  <div class="meta">Flavor_Sans · Regular (único peso) · CAIXA ALTA · tracking amplo</div>
+</div>
+
+<div class="block">
+  <div class="label">H2 / Subhead — Roboto Mono 700</div>
+  <div class="h2-sample">Liderança sem abrir mão do código</div>
+  <div class="meta">Roboto Mono · 700</div>
+</div>
+
+<div class="block">
+  <div class="label">Corpo — Roboto Mono 400</div>
+  <div class="body-sample">9 anos de experiência. Time de 6 devs. R$18k/mês. A dor não é técnica — é saber que tu resolve o problema, mas o sistema não traduz isso em crescimento.</div>
+  <div class="meta">Roboto Mono · 400 · line-height 1.6</div>
+</div>
+
+<div class="block">
+  <div class="label">Caption / Badge — Roboto Mono 500–700</div>
+  <div class="caption-sample">COMUNIDADE · 2000+ MEMBROS · NPS 76</div>
+  <div class="meta">Roboto Mono · 500–700 · letter-spacing 0.05em</div>
+</div>
+
+<div class="block">
+  <div class="label">Hierarquia nos Ads — Escala de tamanhos</div>
+  <div class="scale">
+    <div class="scale-row">
+      <div class="scale-size">120–170px</div>
+      <div style="font-family:var(--font-display);font-size:48px;text-transform:uppercase;letter-spacing:0.04em;color:#fff;">ÂNCORA</div>
+    </div>
+    <div class="scale-row">
+      <div class="scale-size">54–72px</div>
+      <div style="font-family:var(--font-display);font-size:32px;text-transform:uppercase;letter-spacing:0.04em;color:#fff;">Headline normal</div>
+    </div>
+    <div class="scale-row">
+      <div class="scale-size">30–38px</div>
+      <div style="font-family:var(--font-body);font-size:20px;font-weight:600;color:var(--ad-text-soft);">Subhead com <span style="color:var(--ad-text-gold);">keyword</span></div>
+    </div>
+    <div class="scale-row">
+      <div class="scale-size">22–26px</div>
+      <div style="font-family:var(--font-body);font-size:14px;font-weight:700;background:#663399;color:#fff;padding:3px 12px;border-radius:999px;display:inline-block;text-transform:uppercase;letter-spacing:0.04em;">COMUNIDADE</div>
+    </div>
+    <div class="scale-row">
+      <div class="scale-size">30–34px</div>
+      <div style="font-family:var(--font-body);font-size:18px;font-weight:700;color:#fff;">Entrar agora →</div>
+    </div>
+  </div>
+  <div class="meta" style="margin-top:16px;">Headline âncora: gradiente metálico ou outline · Preço: 60–84px · peso 800</div>
+</div>
+
+</body>
+</html>

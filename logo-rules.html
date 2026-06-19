@@ -1,0 +1,116 @@
+<!-- @dsCard group="Logo" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>TLC — Regras de Logo</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap');
+  :root {
+    --font-body: "Roboto Mono", monospace;
+    --navy-950: #161518;
+    --navy-700: #192a56;
+    --blue-brand: #0097e6;
+    --purple-400: #a537fd;
+    --ad-text-soft: #c9d2e3;
+    --logo-text: #353434;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--navy-950); color: #fff; padding: 48px; font-family: var(--font-body); }
+  .section { margin-bottom: 48px; }
+  .label { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--purple-400); margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .variant {
+    border-radius: 12px;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .variant-name { font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-align: center; color: var(--ad-text-soft); }
+  hr { border: none; border-top: 1px solid rgba(255,255,255,0.07); margin: 40px 0; }
+  .meta { font-size: 10px; color: var(--ad-text-soft); line-height: 1.6; }
+
+  /* Logo mark */
+  .hex { clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%); }
+  .logo-h { display: flex; align-items: center; gap: 10px; }
+  .logo-wordmark { font-family: var(--font-body); font-weight: 700; letter-spacing: 0.04em; font-size: 11px; text-transform: uppercase; white-space: nowrap; }
+  .logo-v { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+
+  /* Rules */
+  .rules { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .rule-ok  { background: rgba(63,195,128,0.08); border: 1px solid rgba(63,195,128,0.25); border-radius: 10px; padding: 16px; }
+  .rule-bad { background: rgba(229,9,20,0.08); border: 1px solid rgba(229,9,20,0.25); border-radius: 10px; padding: 16px; }
+  .rule-head { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+  .rule-ok .rule-head { color: #3fc380; }
+  .rule-bad .rule-head { color: #E50914; }
+  .rule-body { font-size: 10px; color: var(--ad-text-soft); line-height: 1.6; }
+</style>
+</head>
+<body>
+
+<div class="section">
+  <div class="label">Variantes do Logo</div>
+  <div class="grid">
+
+    <!-- Horizontal 2 cores -->
+    <div class="variant" style="background:#ffffff;">
+      <div class="logo-h">
+        <div class="hex" style="background:var(--blue-brand);width:32px;height:32px;"></div>
+        <div class="logo-wordmark" style="color:var(--logo-text);">Tech Leads Club</div>
+      </div>
+      <div class="variant-name" style="color:#666;">Horizontal 2 cores<br>Fundo: branco / off-white</div>
+    </div>
+
+    <!-- Horizontal branco -->
+    <div class="variant" style="background:var(--navy-700);">
+      <div class="logo-h">
+        <div class="hex" style="background:#ffffff;width:32px;height:32px;"></div>
+        <div class="logo-wordmark" style="color:#ffffff;">Tech Leads Club</div>
+      </div>
+      <div class="variant-name">Horizontal branco<br>Fundo: qualquer sólido da paleta</div>
+    </div>
+
+    <!-- Vertical branco -->
+    <div class="variant" style="background:var(--blue-brand);">
+      <div class="logo-v">
+        <div class="hex" style="background:#ffffff;width:40px;height:40px;"></div>
+        <div class="logo-wordmark" style="color:#ffffff;text-align:center;line-height:1.4;">TECH<br>LEADS<br>CLUB</div>
+      </div>
+      <div class="variant-name">Vertical branco<br>Fundo: sólidos coloridos</div>
+    </div>
+
+  </div>
+  <div class="meta" style="margin-top:16px;">Zona de proteção = x (largura do símbolo hexagonal) em todos os lados · Logo horizontal: cantos ou rodapé, nunca centro superior · Logo vertical: centro da imagem ou rodapé</div>
+</div>
+
+<hr>
+
+<div class="section">
+  <div class="label">Regras de Uso</div>
+  <div class="rules">
+    <div class="rule-ok">
+      <div class="rule-head">✓ Permitido</div>
+      <div class="rule-body">
+        Logo 2 cores sobre branco ou preto<br>
+        Logo branco sobre qualquer sólido da paleta<br>
+        Zona de proteção respeitada<br>
+        Logo em área legível, sem sobreposição de foto
+      </div>
+    </div>
+    <div class="rule-bad">
+      <div class="rule-head">✗ Proibido</div>
+      <div class="rule-body">
+        Logo sobre gradiente<br>
+        Logo 2 cores sobre fundo colorido ou azul<br>
+        Logo em cores fora da paleta<br>
+        Logo junto de títulos na mesma área<br>
+        Lemon Milk fora do logotipo
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
